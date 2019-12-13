@@ -12,3 +12,11 @@ Více pak video: https://youtu.be/Rtg5QJlb484?t=699
 
 ### Klimatické modely
 * [CARBON BRIEF: How well have climate models projected global warming](https://www.carbonbrief.org/analysis-how-well-have-climate-models-projected-global-warming)
+
+### Divestment
+* Co vsechno to muze obnaset shrnuje obsahly clanek [NewYorker: money is the oxygen...]( https://www.newyorker.com/news/daily-comment/money-is-the-oxygen-on-which-the-fire-of-global-warming-burns)
+   - velke banky prestanou pujcovat rozsahlym fosilnim projektum (pripadne lze rozdelit na “nepujcovat na nove zacinajici projekty” a nasledne “snizovat financovani existujicich projektu”)
+   - velke investicni fondy budou snizovat zastoupeni fosilnich firem ve svych portfoliich (a nabizet klientum vice nefosilni investicni produkty)
+   - pojistovny se zavazou nepojistovat fosilni projekty
+   - obcane se mohou zapojovat do kampani, protestu a bojkotu usilujicich o dosazeni vyse uvedenych bodu (napr. protesty ci bojkoty pobocek vyse uvedenych bank)
+* Report [Banking on Climate](https://www.ran.org/wp-content/uploads/2019/03/Banking_on_Climate_Change_2019_vFINAL1.pdf)
