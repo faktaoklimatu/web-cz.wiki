@@ -1,9 +1,9 @@
-###Fossil fuel subsidies  
+### Fossil fuel subsidies  
 * [The Guardian: ...](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) 
 * [Euro.cz: Jak azplatit energetickou revoluci](https://www.euro.cz/byznys/deset-procent-dotaci-na-fosilni-zdroje-bude-stacit-na-zelenou-revoluci-1461275)
 
 ### Divestment
-* Co vsechno to muze obnaset shrnuje obsahly clanek: https://www.newyorker.com/news/daily-comment/money-is-the-oxygen-on-which-the-fire-of-global-warming-burns
+* Co vsechno to muze obnaset shrnuje obsahly clanek [NewYorker: money is the oxygen...]( https://www.newyorker.com/news/daily-comment/money-is-the-oxygen-on-which-the-fire-of-global-warming-burns)
    - velke banky prestanou pujcovat rozsahlym fosilnim projektum (pripadne lze rozdelit na “nepujcovat na nove zacinajici projekty” a nasledne “snizovat financovani existujicich projektu”)
    - velke investicni fondy budou snizovat zastoupeni fosilnich firem ve svych portfoliich (a nabizet klientum vice nefosilni investicni produkty)
    - pojistovny se zavazou nepojistovat fosilni projekty
