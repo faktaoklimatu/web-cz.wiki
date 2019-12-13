@@ -20,3 +20,8 @@ Více pak video: https://youtu.be/Rtg5QJlb484?t=699
    - pojistovny se zavazou nepojistovat fosilni projekty
    - obcane se mohou zapojovat do kampani, protestu a bojkotu usilujicich o dosazeni vyse uvedenych bodu (napr. protesty ci bojkoty pobocek vyse uvedenych bank)
 * Report [Banking on Climate](https://www.ran.org/wp-content/uploads/2019/03/Banking_on_Climate_Change_2019_vFINAL1.pdf)
+
+### Carbon Capture and Storage
+* IPCC uznava, ze Carbon Capture & Storage je nezbytny, pokud mame usilovat o otepleni do 1,5 °C.
+* [Video](https://www.youtube.com/watch?v=XHX9pmQ6m_s) Ve videu tvrdi, ze mohou provozovat CCS s cenou 94-232 $ / t CO2 (a odkazuji na stavajici technologie s cenou cca 600 $ / t CO2. Podle IPCC jsem nekde videl i nizsi odhad, nicmene tyto vypadaji duveryhodneji. Odhadoval bych, ze s dalsim rozsirenim technologii ceny jeste poklesnou. Zaroven toto take povazuji za maximalni odhady pro nezbytnou uhlikovou dan, pokud by byla v takove vysi, vedla by k masivnimu rozsireni CCS. Aktualne fungujici CCS projekty odchytavaji radove desitky milionu tun CO2 rocne.
+
