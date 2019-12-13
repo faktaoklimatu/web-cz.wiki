@@ -9,3 +9,6 @@
 * Ganopolski, A. & Winkelmann, Ricarda & Schellnhuber, Hans. (2016). Critical insolation–CO2 relation for diagnosing past and future glacial inception. Nature. 529. 200-203. 10.1038/nature16494
 Nastartování doby ledové skrze růst severních ledovců je obecně přisuzován sníženému letnímu oslunění boreálních zeměpisných šířek. V současné době je letní oslunění blízko minima ale žádný růst ledovců nepozorujeme. V článku navrhují vztah, který provazuje nejen oslunění, ale i koncentraci CO2. Tento vztah dobře vysvětluje starty předchozích dob ledových. Dále předvídá, že nárůst koncentrace CO2 pravděpodobně zabraňuje příchodu další doby ledové po nejbližších 50 000let, při dalším zvýšení koncentrace pravděpodobně i dalších 100 000 let.
 Více pak video: https://youtu.be/Rtg5QJlb484?t=699
+
+### Klimatické modely
+* [CARBON BRIEF: How well have climate models projected global warming](https://www.carbonbrief.org/analysis-how-well-have-climate-models-projected-global-warming)
