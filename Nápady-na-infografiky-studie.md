@@ -1,0 +1,1 @@
+* ** Fossil fuel subsidies**  [The Guardian: ...](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) [Euro.cz: Jak azplatit energetickou revoluci](https://www.euro.cz/byznys/deset-procent-dotaci-na-fosilni-zdroje-bude-stacit-na-zelenou-revoluci-1461275)
