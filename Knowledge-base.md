@@ -28,3 +28,7 @@ Více pak video: https://youtu.be/Rtg5QJlb484?t=699
 ### Korálové útesy
 * [Nature: Grief grips scientist wittnesing the reef decline](https://www.nature.com/articles/d41586-019-02656-8)
 
+## Energetika
+* [Britske listy: srovnani cen elektriny z plynu, solaru a vetrniku](https://blisty.cz/art/96940-studie-elektrarny-na-zemni-plyn-budou-do-roku-2035-prevalcovany-solarni-a-vetrnou-energii.html)
+* [Deloite: rozvoj obnovitelnych zdroju v CR](https://www2.deloitte.com/cz/cs/pages/energy-and-resources/articles/rozvoj-obnovitelnych-zdroju-do-roku-2030.html)
+* [Energetika.tzb: Navrh ceskeho energetickeho planu...](https://energetika.tzb-info.cz/energeticka-politika/19784-navrh-ceskeho-planu-pro-zmeny-klimatu-prehlizi-nejlevnejsi-technologie-oze-zustava-repka-a-paleni-biomasy)
