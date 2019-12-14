@@ -1,1 +1,1 @@
-Welcome to the faktaoklimatu wiki!
+Jednotlivé sekce (stránky) Wiki vizte vpravo
