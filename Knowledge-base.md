@@ -2,6 +2,7 @@
 * [John Cook (sceptical scientist) on Climate change communication](https://www.btrtoday.com/listen/btrweekly/ep-137-john-cook-on-climate-change-communication-w-joe-virgillito-ford-v-ferrari/) - Rozebírá mimo jiné argumentační vzorce (RedHerring, False dichotomies...) 
 
 ## Articles
+
 ### Citlivost klimatu 
 * [Knutti,Hegerl: Equilibrium sensitivity ..., Nature Geoscience](https://www.researchgate.net/publication/232797742_Knutti_R_Hegerl_G_C_The_equilibrium_sensitivity_of_the_Earth's_temperature_to_radiation_changes_Nature_Geosci_1_735-743) - přehledový článek. Hlavní message: Nejlepší odhady klimatické citlivosti 2.1°C - 5.5°C zůstávají i přes velké úsilí ve výzkumu po dvě desetiletí stejné - a nedaří se rozptyl snížit. Článek vysvětluje důvody nejistoty a poznání, které z toho plynou. 
 
@@ -9,6 +10,9 @@
 * Ganopolski, A. & Winkelmann, Ricarda & Schellnhuber, Hans. (2016). Critical insolation–CO2 relation for diagnosing past and future glacial inception. Nature. 529. 200-203. 10.1038/nature16494
 Nastartování doby ledové skrze růst severních ledovců je obecně přisuzován sníženému letnímu oslunění boreálních zeměpisných šířek. V současné době je letní oslunění blízko minima ale žádný růst ledovců nepozorujeme. V článku navrhují vztah, který provazuje nejen oslunění, ale i koncentraci CO2. Tento vztah dobře vysvětluje starty předchozích dob ledových. Dále předvídá, že nárůst koncentrace CO2 pravděpodobně zabraňuje příchodu další doby ledové po nejbližších 50 000let, při dalším zvýšení koncentrace pravděpodobně i dalších 100 000 let.
 Více pak video: https://youtu.be/Rtg5QJlb484?t=699
+
+### Stabilizing climate requires near-zero emissions
+* https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2007GL032388 Autoři článku modelují dlouhodobou odezvu systému na emise uhlíku. (Kumulativní Emise - Koncentrace CO2 - Změna teploty oceánů - měna teploty atmosféry)Carbon sinks (puda, ocean) pohlcuji emise uhliku z atmosfery, ale zaroven ohrev atmosfery vede k otepleni oceanu. I pokud prestaneme vypoustet emise uhliku temer uplne a CO2 v atmosfere bude klesat v dusledku carbon sinks, teplota presto bude po nekolik staleti stabilne zvysena, protoze pokles CO2 v atmosfere bude vyvazen oteplenim oceanu. Proto pro dosazeni stabilni teploty je potreba zredukovat emise v podstate na nulu. 
 
 ### Klimatické modely
 * [CARBON BRIEF: How well have climate models projected global warming](https://www.carbonbrief.org/analysis-how-well-have-climate-models-projected-global-warming)
