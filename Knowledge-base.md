@@ -33,5 +33,9 @@ Více pak video: https://youtu.be/Rtg5QJlb484?t=699
 * [Deloite: rozvoj obnovitelnych zdroju v CR](https://www2.deloitte.com/cz/cs/pages/energy-and-resources/articles/rozvoj-obnovitelnych-zdroju-do-roku-2030.html)
 * [Energetika.tzb: Navrh ceskeho energetickeho planu...](https://energetika.tzb-info.cz/energeticka-politika/19784-navrh-ceskeho-planu-pro-zmeny-klimatu-prehlizi-nejlevnejsi-technologie-oze-zustava-repka-a-paleni-biomasy)
 
+###Ekonomika
+* [Exponential Roadmap](https://exponentialroadmap.org/) - organiazce, která vydala několik reportů. Reporty jsou barevné s mnoha fotkama a málo tvrdýma datama. Některé tvrzení jsou zajímavé, docela dobře postihují to, že cesta k nízkouhlíkové budoucnosti se bude týkat všech sektorů. Některé sektory se těžko dekarbonizují, jiné snáze...  Poznámky Honzy Myzlivečka: je to "povídání" čím toho lze dosáhnout, nikoliv faktická argumentace že tohle je nejlevnější způsob, nebo že tohle jsou způsoby/technologie s pozitivní Cost- benefit analýzou.
+Jsou tam nějaké zajímavé odkazy a citáty. Například, na straně 30, "The UK Committee on Climate Change, for example, estimates the direct cost of achieving net zero emissions by 2050 is just 1–2% of the UK’s GDP". Pokud by to byla pravda, tak je to strasně levné (1-2% HDP v podstatě znamená "posunout" hospodářský růst o půl roku zpět, nebo v případě ČR investovat cca 50-100 mld Kč ročně - vzhledem k tomu, že v ČR dáváme na podporu soukromého podnikání 100 mld CZK ročně (v tom nejsou peníze EU a spousta dalších subsidies), tak vyřešit největší riziko pro naši civilizaci za polovinu až stejnou cenu by bylo absurdně levné    
+
 ### Klimatická data pro místa v ČR
 * BRNO: https://data.brno.cz/klima/
