@@ -9,3 +9,6 @@
    - pojistovny se zavazou nepojistovat fosilni projekty
    - obcane se mohou zapojovat do kampani, protestu a bojkotu usilujicich o dosazeni vyse uvedenych bodu (napr. protesty ci bojkoty pobocek vyse uvedenych bank)
 * Report [Banking on Climate](https://www.ran.org/wp-content/uploads/2019/03/Banking_on_Climate_Change_2019_vFINAL1.pdf)
+
+## Rizika FVE?
+* lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
