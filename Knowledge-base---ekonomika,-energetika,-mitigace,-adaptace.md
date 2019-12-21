@@ -1,4 +1,4 @@
-# Vše mimo fyziikální věci 
+# Vše mimo fyzikální věci 
  
 ### Energetika
 * [Britske listy: srovnani cen elektriny z plynu, solaru a vetrniku](https://blisty.cz/art/96940-studie-elektrarny-na-zemni-plyn-budou-do-roku-2035-prevalcovany-solarni-a-vetrnou-energii.html)
