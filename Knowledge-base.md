@@ -4,6 +4,9 @@
 
 ## Articles
 
+## Ice core record
+* [Nature:Two-million-year-old snapshots of atmospheric gases from Antarctic ice](https://www.nature.com/articles/s41586-019-1692-3) Podrobnější rozbor včetně izotopových stop. Mimo posledních 800 000 let nejsou záznamy spojité, pouze odhady...
+
 ### Citlivost klimatu 
 * [Knutti,Hegerl: Equilibrium sensitivity ..., Nature Geoscience](https://www.researchgate.net/publication/232797742_Knutti_R_Hegerl_G_C_The_equilibrium_sensitivity_of_the_Earth's_temperature_to_radiation_changes_Nature_Geosci_1_735-743) - přehledový článek. Hlavní message: Nejlepší odhady klimatické citlivosti 2.1°C - 5.5°C zůstávají i přes velké úsilí ve výzkumu po dvě desetiletí stejné - a nedaří se rozptyl snížit. Článek vysvětluje důvody nejistoty a poznání, které z toho plynou. 
 
