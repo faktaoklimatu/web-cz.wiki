@@ -15,6 +15,8 @@ Více pak video: https://youtu.be/Rtg5QJlb484?t=699
 
 ### Klimatické modely
 * [CARBON BRIEF: How well have climate models projected global warming](https://www.carbonbrief.org/analysis-how-well-have-climate-models-projected-global-warming)
+* [Geophys. research letters: Evaluating the performance of past climate model projections](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2019GL085378) Analýza výsledků modelů z let 1970 - 2007, srovnání skutečného vývoje GMST a modelované předpovědi, srovnání předpokládaného a reálného vývoje koncentrací CO2 a dalších driverů v modelech. 
+
 ### Korálové útesy
 * [Nature: Grief grips scientist wittnesing the reef decline](https://www.nature.com/articles/d41586-019-02656-8)
 
