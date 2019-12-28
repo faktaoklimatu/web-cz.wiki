@@ -22,3 +22,4 @@ Více pak video: https://youtu.be/Rtg5QJlb484?t=699
 
 ### Klimatická data pro místa v ČR
 * BRNO: https://data.brno.cz/klima/
+* Budoucí scénaře pro ČR: [článek - Seznam.cz](https://www.seznamzpravy.cz/clanek/cesko-se-ohriva-tady-jsou-duvody-proc-na-vanoce-neni-snih-85184) obsahuje data z ČHMÚ - tedy ČHMÚ má data dó roku 2100 ale nikde je nevystavuje?
