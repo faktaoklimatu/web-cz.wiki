@@ -22,6 +22,10 @@ How do scientists produce climate model information for specific regions?
 * [Geophys. research letters: Evaluating the performance of past climate model projections](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2019GL085378) Analýza výsledků modelů z let 1970 - 2007, srovnání skutečného vývoje GMST a modelované předpovědi, srovnání předpokládaného a reálného vývoje koncentrací CO2 a dalších driverů v modelech. 
 * [Dokumentace k modelu klimatu](http://www.umr-cnrm.fr/gmgec/arpege-climat/ARPCLI-V5.2/doca/doca.html) - odkazuje na ni Ladislav Metelka v jednom ze svých [článků](http://blog.aktualne.cz/blogy/ladislav-metelka.php?itemid=35463)
 
+### Representative Concentration Pathways
+* [Climatic Change(2011): RCP an overview](https://link.springer.com/article/10.1007/s10584-011-0148-z) přehledový článek publikovaný v Climatich change. 
+* [CARBON BRIEF> carbon budget and RCP](https://www.carbonbrief.org/analysis-four-years-left-one-point-five-carbon-budget)
+
 ### Korálové útesy
 * [Nature: Grief grips scientist wittnesing the reef decline](https://www.nature.com/articles/d41586-019-02656-8)
 
