@@ -1,4 +1,9 @@
 # Fyzika, teploty, data
+
+### CO2 sopečná aktivita vs. antropogenní CO2
+
+* [Am.Geophys.Un: Volcanic vs Human Carbon](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2011EO240001) - odkazují na různé odhady množství CO2 ze sopečné činnosti - mezi 0.1 - 0.4 Gt CO2 ročně. Antropogenní emise jsou kolem 40 Gt CO2 ročně. 
+
 ### Ice core record
 * [Nature:Two-million-year-old snapshots of atmospheric gases from Antarctic ice](https://www.nature.com/articles/s41586-019-1692-3) Podrobnější rozbor včetně izotopových stop. Mimo posledních 800 000 let nejsou záznamy spojité, pouze odhady...
 
