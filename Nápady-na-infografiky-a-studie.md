@@ -1,5 +1,5 @@
-
 ### Slovníček a odkazy
+
 * https://www.kurovcovamapa.cz/
 * Kniha: A Bright Future: How Some Countries Have Solved Climate Change and the Rest Can Follow http://www.brightfuturebook.com/
 
@@ -9,6 +9,8 @@
     * Výhody: 1. dobře čitelné, 2. je to stručné, jasné a výstižné, 3. vědecky podložené, 4. nekontroverzní, 5. aktivizační, 6. obsahuje to naději
 * [Článek z Nature](https://www.nature.com/immersive/d41586-019-02711-4/index.html)
     * Ondráš: Za mě bych si dovolil vyzdvihnout části "NATIONAL COMMITMENTS" a "Climate change's heavy toll"
+* Studie/Grafika: EXXON
+    * [Interní zpráva Exxonu o dopadech spalování fosilních paliv na klima](https://insideclimatenews.org/sites/default/files/documents/1982%20Exxon%20Primer%20on%20CO2%20Greenhouse%20Effect.pdf), [Zpráva hodnotící aktivity fosilního průmyslu v rámci dezinformačních kampaní](http://www.bristol.ac.uk/news/2019/october/america-misled.html), [GRAFIKA K PŘEBRANI Vědecká analýza interních a externích dokumentů Exxonu (peer reviewed)](https://iopscience.iop.org/article/10.1088/1748-9326/aa815f), [další zpráva](https://insideclimatenews.org/sites/default/files/documents/1982%20Exxon%20Primer%20on%20CO2%20Greenhouse%20Effect.pdf), [Článek z huffington postu o tom, že uhlený průmysl věděl o klimatické změně už v roce 1966](https://m.huffpost.com/us/entry/us_5dd6bbebe4b0e29d7280984f?guce_referrer=aHR0cHM6Ly90LmNvL00yaGlqeXBWZWM&guce_referrer_sig=AQAAAKTs699fyKXfbqYXH1I3Paqd5lX7Mn7AhUuf81gkgFizENPUDPZqZiwyWxvot7NGREGoPoWiQL9saPWwVNQ7w6lpNDQxYGrPVp8okVsABufPVpd5-rGhx2mCVjHb4_uA3SjdTVLy83w6Q93lU2YCSYEBIJW19e4ZmNfZaOvyUGB8)
 
 ### Teploty
 
