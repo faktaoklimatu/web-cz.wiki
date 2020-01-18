@@ -3,6 +3,13 @@
 * Ten words: https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf (strana 3)
     * Výhody: 1. dobře čitelné, 2. je to stručné, jasné a výstižné, 3. vědecky podložené, 4. nekontroverzní, 5. aktivizační, 6. obsahuje to naději
 
+### Voda, kryosféra
+
+* Studie: IPCC SR Ocean and Cryosphere
+    * https://www.carbonbrief.org/in-depth-qa-the-ipccs-special-report-on-the-ocean-and-cryosphere?utm_source=TwitterVid&utm_medium=social&utm_campaign=IPCCoceans0919
+    * https://ekolist.cz/cz/publicistika/nazory-a-komentare/radimn-tolasz-dalsi-zprava-ipcc-oceany-a-kryosfera-v-menicim-se-klimatu
+    * https://www.greenpeace.org/czech/tiskova-zprava/4389/nova-zprava-klimatologu-oceany-v-krizi-roztavani-ledovcu-a-zvysovani-morske-hladiny/
+
 ### Fossil fuel subsidies
 
 * [The Guardian: Just 10% of fossil fuel subsidy cash 'could pay for green transition'](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) 
