@@ -1,5 +1,3 @@
-# Fyzika, teploty, data
-
 ### CO2 sopečná aktivita vs. antropogenní CO2
 
 * [Am.Geophys.Un: Volcanic vs Human Carbon](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2011EO240001) - odkazují na různé odhady množství CO2 ze sopečné činnosti - mezi 0.1 - 0.4 Gt CO2 ročně. Antropogenní emise jsou kolem 40 Gt CO2 ročně. 
