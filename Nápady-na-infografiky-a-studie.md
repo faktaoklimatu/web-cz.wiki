@@ -51,6 +51,12 @@
 
 * Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
 
-### Interaktivní infografika - jak se změnilo klima od doby kdy ses narodil
+## Interaktivní infografika
+
+### jak se změnilo klima od doby kdy ses narodil
 * Klimatická změna v Austrálii od roku, kdy ses narodil (zadáš) - grafika postupně vypráví příběh
 https://www.abc.net.au/news/2019-12-06/how-climate-change-has-impacted-your-life/11766018
+
+### Mapy z Arcdata 
+Chtěli bychom embednout interaktivní mapy, ktere vytvořila společnost ARCdata a Radim Tolasz použil ve sve prezentaci. StoryMaps od Radima Tolasze https://storymaps.arcgis.com/stories/623ff16d5dd54607a1a272539aa5dda2
+kontakt na společnost ARCdata inka.tesarova@arcdata.cz
