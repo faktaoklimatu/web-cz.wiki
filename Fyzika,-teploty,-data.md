@@ -43,3 +43,6 @@ How do scientists produce climate model information for specific regions?
 
 * BRNO: https://data.brno.cz/klima/
 * Budoucí scénaře pro ČR: [článek - Seznam.cz](https://www.seznamzpravy.cz/clanek/cesko-se-ohriva-tady-jsou-duvody-proc-na-vanoce-neni-snih-85184) obsahuje data z ČHMÚ - tedy ČHMÚ má data dó roku 2100 ale nikde je nevystavuje?
+* Klimatická data pro svět: 
+  * https://climexp.knmi.nl/selectstation.cgi?id=someone@somewhere
+  * https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
