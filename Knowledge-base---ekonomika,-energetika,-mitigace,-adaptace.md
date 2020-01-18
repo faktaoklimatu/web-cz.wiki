@@ -23,3 +23,5 @@ Jsou tam nějaké zajímavé odkazy a citáty. Například, na straně 30, "The 
 * IPCC uznava, ze Carbon Capture & Storage je nezbytny, pokud mame usilovat o otepleni do 1,5 °C.
 * [Video](https://www.youtube.com/watch?v=XHX9pmQ6m_s&fbclid=IwAR2NM1KcOYKYizow32ZJ26cA8kvrgqixUqBcevJ97TWmRsOGv8-ITsHJVBw) Ve videu tvrdi, ze mohou provozovat CCS s cenou 94-232 $ / t CO2 (a odkazuji na stavajici technologie s cenou cca 600 $ / t CO2. Podle IPCC jsem nekde videl i nizsi odhad, nicmene tyto vypadaji duveryhodneji. Odhadoval bych, ze s dalsim rozsirenim technologii ceny jeste poklesnou. Zaroven toto take povazuji za maximalni odhady pro nezbytnou uhlikovou dan, pokud by byla v takove vysi, vedla by k masivnimu rozsireni CCS. Aktualne fungujici CCS projekty odchytavaji radove desitky milionu tun CO2 rocne.
 
+### Emise se započítáním importu a exportu
+* https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
