@@ -2,6 +2,8 @@
 
 * Ten words: [zpráva zde](https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf), strana 3
     * Výhody: 1. dobře čitelné, 2. je to stručné, jasné a výstižné, 3. vědecky podložené, 4. nekontroverzní, 5. aktivizační, 6. obsahuje to naději
+* [Článek z Nature](https://www.nature.com/immersive/d41586-019-02711-4/index.html)
+    * Ondráš: Za mě bych si dovolil vyzdvihnout části "NATIONAL COMMITMENTS" a "Climate change's heavy toll"
 
 ### CO2, emise
 
