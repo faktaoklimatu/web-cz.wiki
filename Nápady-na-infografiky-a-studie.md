@@ -20,3 +20,7 @@
 ### Rizika FVE
 
 * Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
+
+### Interaktivní infografika - jak se změnilo klima od doby kdy ses narodil
+* Klimatická změna v Austrálii od roku, kdy ses narodil (zadáš) - grafika postupně vypráví příběh
+https://www.abc.net.au/news/2019-12-06/how-climate-change-has-impacted-your-life/11766018?fbclid=IwAR1Z4eJi51wyzdS7-dsqTqB6Xd2xyBzHpeYX6jP0N8vYCOgq3GRxQjIv-gE
