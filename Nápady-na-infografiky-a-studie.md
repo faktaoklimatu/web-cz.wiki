@@ -17,6 +17,8 @@
 * Studie: [Detection of climate signal in Europe](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2019GL082062), [český text](https://ct24.ceskatelevize.cz/veda/2909360-evropa-se-otepluje-jeste-rychleji-nez-se-cekalo-prokazala-studie?fbclid=IwAR0ipQmd8fs6Jio1PF_bumQA7KFoZvLSEr0O9mH-nIlkzshRx1RcbKZnI4s)
 * [2100 Warming Projections](https://climateactiontracker.org/global/temperatures/)
 * [Warming stripes](https://www.warningstripes.com/)
+* Grafika reprezentující růst teplot - data ze stanic:  https://climexp.knmi.nl/selectstation.cgi?id=someone@somewhere
+https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 
 ### CO2, emise
 
