@@ -3,6 +3,11 @@
 * Ten words: https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf (strana 3)
     * Výhody: 1. dobře čitelné, 2. je to stručné, jasné a výstižné, 3. vědecky podložené, 4. nekontroverzní, 5. aktivizační, 6. obsahuje to naději
 
+### CO2, emise
+
+* Koncentrace CO2 – různá místa: Převzít graf, který zobrazuje roční průběh koncentrace CO2 na růzzných měřících místech planety. (https://www.esrl.noaa.gov/gmd/ccgg/trends/gl_trend.html)
+* Studie 80% sníženi emisí v ČR: https://idea.cerge-ei.cz/files/IDEA_Studie_21_2016_Snizeni_emisi_sklenikovych_plynu/mobile/index.html#p=1
+
 ### Voda, kryosféra
 
 * Studie: IPCC SR Ocean and Cryosphere
