@@ -56,9 +56,16 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 
 * Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
 
-## Budoucnost
+# Budoucnost
 
 * __Cesko 2050/2100 - scénáre, zobrazeni, budoucnosti...__ Nějaká data prezentuje článek https://www.seznamzpravy.cz/clanek/cesko-se-ohriva-tady-jsou-duvody-proc-na-vanoce-neni-snih-85184 - zjevně má ČHMÚ k dispozici data ze simulací, která ale nedává k dispozici veřejně
+
+### Narativní Scénáře pro adaptive scenario planning
+
+* Pro policy makers nedávají pravděpodobnostní mapy moc smysl. Je potřeba připravit narativy + data pro několik plausible scenarios. Postup práce asi z obou konců: zjisit, jaká data máme k dispozici (např. očekávané počty tropických dní pro Brno, očekávané srážky, modelované odpary??) /// přemýšlet o tom, jaká data bychom pořebovali k napsání plausible příběhu (pětiletka 2025-2030 byl pro brno velmi suchá, v roce 2026 město poprvé omezilo dodávky pitné vody...) Asi by bylo dobré mít představu jaká data koho zajímají: co zajímá zemědělce? Co zazjímá energetiky?
+* https://medium.com/@george.gpt/social-collapse-is-inevitable-563fe1fe40b
+* https://www.abc.net.au/news/2019-12-06/how-climate-change-has-impacted-your-life/11766018
+* Nějaká data prezentuje článek https://www.seznamzpravy.cz/clanek/cesko-se-ohriva-tady-jsou-duvody-proc-na-vanoce-neni-snih-85184 - zjevně má ČHMÚ k dispozici data ze simulací, která ale nedává k dispozici veřejně
 
 ## Interaktivní infografika
 
