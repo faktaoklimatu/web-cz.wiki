@@ -1,6 +1,7 @@
 
 ### Slovníček a odkazy
 * https://www.kurovcovamapa.cz/
+* Kniha: A Bright Future: How Some Countries Have Solved Climate Change and the Rest Can Follow http://www.brightfuturebook.com/
 
 ### Big picture
 
