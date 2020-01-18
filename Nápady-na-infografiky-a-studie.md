@@ -1,3 +1,7 @@
+
+### Slovníček a odkazy
+* https://www.kurovcovamapa.cz/
+
 ### Big picture
 
 * Ten words: [zpráva zde](https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf), strana 3
