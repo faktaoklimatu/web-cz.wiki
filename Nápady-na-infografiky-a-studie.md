@@ -5,6 +5,10 @@
 * [Článek z Nature](https://www.nature.com/immersive/d41586-019-02711-4/index.html)
     * Ondráš: Za mě bych si dovolil vyzdvihnout části "NATIONAL COMMITMENTS" a "Climate change's heavy toll"
 
+### Teploty
+
+* Studie: [Detection of climate signal in Europe](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2019GL082062), [český text](https://ct24.ceskatelevize.cz/veda/2909360-evropa-se-otepluje-jeste-rychleji-nez-se-cekalo-prokazala-studie?fbclid=IwAR0ipQmd8fs6Jio1PF_bumQA7KFoZvLSEr0O9mH-nIlkzshRx1RcbKZnI4s)
+
 ### CO2, emise
 
 * Koncentrace CO2 – různá místa: [Převzít graf](https://www.esrl.noaa.gov/gmd/ccgg/trends/gl_trend.html), který zobrazuje roční průběh koncentrace CO2 na růzzných měřících místech planety.
