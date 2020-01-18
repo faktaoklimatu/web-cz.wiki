@@ -1,8 +1,15 @@
-### Fossil fuel subsidies  
+### Big picture
+
+* Ten words: https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf (strana 3)
+    * Výhody: 1. dobře čitelné, 2. je to stručné, jasné a výstižné, 3. vědecky podložené, 4. nekontroverzní, 5. aktivizační, 6. obsahuje to naději
+
+### Fossil fuel subsidies
+
 * [The Guardian: Just 10% of fossil fuel subsidy cash 'could pay for green transition'](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) 
 * [Euro.cz: Jak zaplatit energetickou revoluci](https://www.euro.cz/byznys/deset-procent-dotaci-na-fosilni-zdroje-bude-stacit-na-zelenou-revoluci-1461275)
 
 ### Divestment
+
 * Co vsechno to muze obnaset shrnuje obsahly clanek [NewYorker: money is the oxygen...]( https://www.newyorker.com/news/daily-comment/money-is-the-oxygen-on-which-the-fire-of-global-warming-burns)
    - velke banky prestanou pujcovat rozsahlym fosilnim projektum (pripadne lze rozdelit na “nepujcovat na nove zacinajici projekty” a nasledne “snizovat financovani existujicich projektu”)
    - velke investicni fondy budou snizovat zastoupeni fosilnich firem ve svych portfoliich (a nabizet klientum vice nefosilni investicni produkty)
@@ -11,4 +18,5 @@
 * Report [Banking on Climate](https://www.ran.org/wp-content/uploads/2019/03/Banking_on_Climate_Change_2019_vFINAL1.pdf)
 
 ### Rizika FVE
+
 * Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
