@@ -8,11 +8,15 @@
 ### Teploty
 
 * Studie: [Detection of climate signal in Europe](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2019GL082062), [český text](https://ct24.ceskatelevize.cz/veda/2909360-evropa-se-otepluje-jeste-rychleji-nez-se-cekalo-prokazala-studie?fbclid=IwAR0ipQmd8fs6Jio1PF_bumQA7KFoZvLSEr0O9mH-nIlkzshRx1RcbKZnI4s)
+* [2100 Warming Projections](https://climateactiontracker.org/global/temperatures/)
+* [Warming stripes](https://www.warningstripes.com/)
 
 ### CO2, emise
 
 * Koncentrace CO2 – různá místa: [Převzít graf](https://www.esrl.noaa.gov/gmd/ccgg/trends/gl_trend.html), který zobrazuje roční průběh koncentrace CO2 na růzzných měřících místech planety.
 * Studie [80% sníženi emisí v ČR](https://idea.cerge-ei.cz/files/IDEA_Studie_21_2016_Snizeni_emisi_sklenikovych_plynu/mobile/index.html#p=1)
+* Infografika RCP (Representative Concentration Pathways)
+    * RCP 2.6 - RCP 4.5 - RCP 6.0 - RCP 8.5 jsou označení emisních scénářů, které vyjadřují možná budoucí vývoje koncentrací skleníkových plynů v atmosféře. ([Wikipedia](https://en.wikipedia.org/wiki/Representative_Concentration_Pathway), [přehledový článek v Climate change 2011](https://link.springer.com/article/10.1007/s10584-011-0148-z)
 
 ### Voda, kryosféra
 
@@ -23,6 +27,10 @@
 
 * [The Guardian: Just 10% of fossil fuel subsidy cash 'could pay for green transition'](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) 
 * [Euro.cz: Jak zaplatit energetickou revoluci](https://www.euro.cz/byznys/deset-procent-dotaci-na-fosilni-zdroje-bude-stacit-na-zelenou-revoluci-1461275)
+
+### Energetika
+
+* Studie: [Sandbag European power sector in 2018](https://sandbag.org.uk/wp-content/uploads/2019/01/The-European-Power-Sector-in-2018-1.pdf)
 
 ### Divestment
 
