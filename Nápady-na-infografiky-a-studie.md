@@ -6,7 +6,7 @@
 ### CO2, emise
 
 * Koncentrace CO2 – různá místa: [Převzít graf](https://www.esrl.noaa.gov/gmd/ccgg/trends/gl_trend.html), který zobrazuje roční průběh koncentrace CO2 na růzzných měřících místech planety.
-* Studie 80% sníženi emisí v ČR: https://idea.cerge-ei.cz/files/IDEA_Studie_21_2016_Snizeni_emisi_sklenikovych_plynu/mobile/index.html#p=1
+* Studie [80% sníženi emisí v ČR](https://idea.cerge-ei.cz/files/IDEA_Studie_21_2016_Snizeni_emisi_sklenikovych_plynu/mobile/index.html#p=1)
 
 ### Voda, kryosféra
 
