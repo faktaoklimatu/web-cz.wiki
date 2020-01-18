@@ -1,6 +1,6 @@
 ### Fossil fuel subsidies  
-* [The Guardian: ...](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) 
-* [Euro.cz: Jak azplatit energetickou revoluci](https://www.euro.cz/byznys/deset-procent-dotaci-na-fosilni-zdroje-bude-stacit-na-zelenou-revoluci-1461275)
+* [The Guardian: Just 10% of fossil fuel subsidy cash 'could pay for green transition'](https://www.theguardian.com/environment/2019/aug/01/fossil-fuel-subsidy-cash-pay-green-energy-transition) 
+* [Euro.cz: Jak zaplatit energetickou revoluci](https://www.euro.cz/byznys/deset-procent-dotaci-na-fosilni-zdroje-bude-stacit-na-zelenou-revoluci-1461275)
 
 ### Divestment
 * Co vsechno to muze obnaset shrnuje obsahly clanek [NewYorker: money is the oxygen...]( https://www.newyorker.com/news/daily-comment/money-is-the-oxygen-on-which-the-fire-of-global-warming-burns)
@@ -10,5 +10,5 @@
    - obcane se mohou zapojovat do kampani, protestu a bojkotu usilujicich o dosazeni vyse uvedenych bodu (napr. protesty ci bojkoty pobocek vyse uvedenych bank)
 * Report [Banking on Climate](https://www.ran.org/wp-content/uploads/2019/03/Banking_on_Climate_Change_2019_vFINAL1.pdf)
 
-## Rizika FVE?
-* lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
+### Rizika FVE
+* Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
