@@ -1,6 +1,12 @@
 Základní rozdělení:
-* **Patří do Issues:** Věci, které se dají "zavřít" (dokončit, přehlásit za hotové). Pouze také, na kterých děláme, na kterých v nejbližší době určite dělat budeme, nebo hlášené chyby, které je potřeba opravit.
-* **Patří do Wiki:** Zajímavé zdroje pro tým ("knowledge base"), nápady na nové infografiky, studie na zpracování.
+* **Patří do Issues:**  
+Věci, které se dají "zavřít" (dokončit, přehlásit za hotové). Pouze také, na kterých děláme, na kterých v nejbližší době určite dělat budeme, nebo hlášené chyby, které je potřeba opravit.
+* **Patří do Wiki:**  
+Zajímavé zdroje pro tým ("knowledge base"), nápady na nové infografiky, nápady na zajímavá data, tipy na studie ke zpracování.
+
+## Nápady
+
+* [[Nápady na infografiky a studie|Nápady-na-infografiky-a-studie]]
 
 ## Knowledge base
 
