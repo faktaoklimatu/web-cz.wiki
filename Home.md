@@ -1,1 +1,0 @@
-Jednotlivé sekce (stránky) Wiki vizte vpravo
