@@ -7,6 +7,7 @@ Zajímavé zdroje pro tým ("knowledge base"), nápady na nové infografiky, ná
 ## Nápady
 
 * [[Nápady na infografiky a studie|Nápady-na-infografiky-a-studie]]
+* [[Další nápady a úvahy|Další-nápady-a-úvahy]]
 
 ## Knowledge base
 
@@ -18,11 +19,3 @@ Zajímavé zdroje pro tým ("knowledge base"), nápady na nové infografiky, ná
 
 * [Google drive projektu](https://drive.google.com/drive/folders/0AOXaXfRGij6ZUk9PVA)
 * [FAQ z pouličních akademií](https://docs.google.com/spreadsheets/d/1O07Cmru9hoJVaZt9DXQexd-rhjvk5mSTC7CFO67U1Bk/edit#gid=0)
-
-## Nápady na infografiky
-
-TBA
-
-## Tipy na studie ke zpracování
-
-TBA
