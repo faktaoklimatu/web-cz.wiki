@@ -52,6 +52,10 @@
 
 * Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
 
+## Budoucnost
+
+* __Cesko 2050/2100 - scénáre, zobrazeni, budoucnosti...__ Nějaká data prezentuje článek https://www.seznamzpravy.cz/clanek/cesko-se-ohriva-tady-jsou-duvody-proc-na-vanoce-neni-snih-85184 - zjevně má ČHMÚ k dispozici data ze simulací, která ale nedává k dispozici veřejně
+
 ## Interaktivní infografika
 
 ### jak se změnilo klima od doby kdy ses narodil
