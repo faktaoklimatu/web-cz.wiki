@@ -32,6 +32,10 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
     * například něco podobného jako graf v sekci __Consumption-based (trade-adjusted) CO2 emissions__ na [Our World In Data](https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions)
     * v některých oblastech jsme naráželi na obtížnost s metodologií (například kam zahrnout geograficky letectví, jak zohlednit export české elektřiny) - tato grafika by pomohla ukázat, proč to není příliš velký problém (v ČR se exporty a importy CO2 v zásadě vyrovnávají)
 
+### Land use
+
+* Land Use - grafika k přebrání ([Visual Capitalist](https://www.visualcapitalist.com/impact-on-climate-change-and-land-use/), [zdroj](https://www.ipcc.ch/site/assets/uploads/2019/08/4.-SPM_Approved_Microsite_FINAL.pdf) grafiky č.1, strana 6, figure C)
+
 ### Voda, kryosféra
 
 * Studie: IPCC SR Ocean and Cryosphere ([carbon brief](https://www.carbonbrief.org/in-depth-qa-the-ipccs-special-report-on-the-ocean-and-cryosphere?utm_source=TwitterVid&utm_medium=social&utm_campaign=IPCCoceans0919), [ekolist.cz](https://ekolist.cz/cz/publicistika/nazory-a-komentare/radimn-tolasz-dalsi-zprava-ipcc-oceany-a-kryosfera-v-menicim-se-klimatu), [Greenpeace](https://www.greenpeace.org/czech/tiskova-zprava/4389/nova-zprava-klimatologu-oceany-v-krizi-roztavani-ledovcu-a-zvysovani-morske-hladiny))
