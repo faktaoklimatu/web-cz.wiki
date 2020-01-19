@@ -31,6 +31,7 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 * Emise obsažené v importech a exportech
     * například něco podobného jako graf v sekci __Consumption-based (trade-adjusted) CO2 emissions__ na [Our World In Data](https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions)
     * v některých oblastech jsme naráželi na obtížnost s metodologií (například kam zahrnout geograficky letectví, jak zohlednit export české elektřiny) - tato grafika by pomohla ukázat, proč to není příliš velký problém (v ČR se exporty a importy CO2 v zásadě vyrovnávají)
+* Doplnit vývoj emisí různých zemí v čase (EDGAR obsahuje emise 1970-2012). Doufám, že v infografice by mohlo vyjít například: 1. pokles emisí EU a zároveň ekonomický růst, 2. u Číny (a dalších regionů) se projeví prudký nárůst emisí v prvních fázích ekonomického růstu, později emise rostou pomaleji než ekonomika
 
 ### Land use
 
