@@ -7,6 +7,7 @@ Zajímavé zdroje pro tým ("knowledge base"), nápady na nové infografiky, ná
 ## Nápady
 
 * [[Nápady na infografiky a studie|Nápady-na-infografiky-a-studie]]
+* [[Nápady na funkcionalitu webu|Nápady-na-funkcionalitu-webu]]
 * [[Další nápady a úvahy|Další-nápady-a-úvahy]]
 
 ## Knowledge base
