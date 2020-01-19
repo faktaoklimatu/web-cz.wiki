@@ -28,6 +28,9 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
     * RCP 2.6 - RCP 4.5 - RCP 6.0 - RCP 8.5 jsou označení emisních scénářů, které vyjadřují možná budoucí vývoje koncentrací skleníkových plynů v atmosféře. ([Wikipedia](https://en.wikipedia.org/wiki/Representative_Concentration_Pathway), [přehledový článek v Climate change 2011](https://link.springer.com/article/10.1007/s10584-011-0148-z)
 * Kolik CO2 emitují Sopky ve srovnání s lidmi nebo pořáry na sibiři?
     * [Forbes](https://www.forbes.com/sites/startswithabang/2017/06/06/how-much-co2-does-a-single-volcano-emit/), [Odborný Článek: American Geophysical Union](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2011EO240001), [Data o požárech](https://graphics.reuters.com/WEATHER-WILDFIRES-ARCTIC/0100B26K13Y/index.html), [deepcarbon.net](https://deepcarbon.net/scientists-quantify-global-volcanic-co2-venting-estimate-total-carbon-earth), [další zdroj](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2011EO240001)
+* Emise obsažené v importech a exportech
+    * například něco podobného jako graf v sekci __Consumption-based (trade-adjusted) CO2 emissions__ na [Our World In Data](https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions)
+    * v některých oblastech jsme naráželi na obtížnost s metodologií (například kam zahrnout geograficky letectví, jak zohlednit export české elektřiny) - tato grafika by pomohla ukázat, proč to není příliš velký problém (v ČR se exporty a importy CO2 v zásadě vyrovnávají)
 
 ### Voda, kryosféra
 
