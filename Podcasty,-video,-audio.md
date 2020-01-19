@@ -5,7 +5,7 @@
 
 ## Video
 
-TBA
+* How it all ends (risk management grid od Grega): [video1](https://www.youtube.com/watch?v=mF_anaVcCXg&list=PL92EE5DBE2987982F), [video2](https://www.youtube.com/watch?v=zORv8wwiadQ&list=PL-Qwcjz_CK4DSZt842xqggQUNAhgkADrL), [video3](https://www.youtube.com/watch?v=M7r0dH5R4WA), [video4](https://www.youtube.com/watch?v=ZqLzFjUMWwU), [kniha](https://www.amazon.com/Whats-Worst-Happen-Craven-2009-08-20/dp/B01K0VM5PG?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duckduckgo-brave-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B01K0VM5PG)
 
 ## Audio
 
