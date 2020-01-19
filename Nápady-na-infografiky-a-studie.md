@@ -36,7 +36,7 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 
 * Studie: IPCC SR Ocean and Cryosphere ([carbon brief](https://www.carbonbrief.org/in-depth-qa-the-ipccs-special-report-on-the-ocean-and-cryosphere?utm_source=TwitterVid&utm_medium=social&utm_campaign=IPCCoceans0919), [ekolist.cz](https://ekolist.cz/cz/publicistika/nazory-a-komentare/radimn-tolasz-dalsi-zprava-ipcc-oceany-a-kryosfera-v-menicim-se-klimatu), [Greenpeace](https://www.greenpeace.org/czech/tiskova-zprava/4389/nova-zprava-klimatologu-oceany-v-krizi-roztavani-ledovcu-a-zvysovani-morske-hladiny))
 * [Rešerše o úbytku alpských ledovců](https://docs.google.com/document/d/1VkoKuyygpQ7YIQU0bREp7hznjOrFw2hctGfiiLgYRy8/edit?fbclid=IwAR0CcypKe5QotItbUqaWl09ozp7gI07ZfNAJQ7zAk9IxGwEs84Nwnqz4xwk) (přispěl Martin Veselý)
-* [[Uhlikova bomba (permafrost)|Permafrost]]
+* [[Uhlikova bomba (permafrost)|Permafrost]] (podstránka)
 
 ### Fossil fuel subsidies
 
