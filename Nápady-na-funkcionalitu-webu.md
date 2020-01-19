@@ -1,4 +1,5 @@
 * Štítkování infografik, studií a dat.
+* "Datasety ako first-class citizens", tj. urobit samostatne stranky pre datasety s metadatami a sprievodnym textom o metodike.
 * Vyhledávání podle textů a štítků.
 * Datasety jako plnohodnotný produkt.
 * Automatizace issues?
