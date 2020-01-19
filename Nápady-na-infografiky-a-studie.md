@@ -51,6 +51,7 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 
 * Studie: [Sandbag European power sector in 2018](https://sandbag.org.uk/wp-content/uploads/2019/01/The-European-Power-Sector-in-2018-1.pdf)
 * Studie: [Dobrodružství fotovoltaiky](https://www.irozhlas.cz/zpravy-domov/fotovoltaika-energetika-obnovitelne-zdroje_1912040600_jab)
+* Infografika: [power generation by source (EU)](https://blisty.cz/art/95914-cr-pali-uhli.html) ([zdroj dat 1](https://sandbag.org.uk/project/power-2018/), [zdroj dat 2](https://sandbag.org.uk/wp-content/uploads/2019/01/Final-excel-Sandbag-Agora-Power-2018.xlsx))
 
 ### Divestment
 
