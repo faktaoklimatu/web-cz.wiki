@@ -45,6 +45,7 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 ### Energetika
 
 * Studie: [Sandbag European power sector in 2018](https://sandbag.org.uk/wp-content/uploads/2019/01/The-European-Power-Sector-in-2018-1.pdf)
+* Studie: [Dobrodružství fotovoltaiky](https://www.irozhlas.cz/zpravy-domov/fotovoltaika-energetika-obnovitelne-zdroje_1912040600_jab)
 
 ### Divestment
 
