@@ -13,7 +13,10 @@
 * Situace: debata u rodinného oběda
 * důchodce - intelektuál (VŠ učitel v penzi, ...)
 * Hipster
-
+* abonent HaDivadla
+* lidi, kteří dělají rozhodnutí
+* lidé, kteří mají potřebu se dál vzdělávat
+* uvědomělá vesnická učitelka na ZŠ
 ### Strategické myšlenky
 
 * **Zeitgeist:** teď, v roce 2019 je časové okno, kdy se utváří v myslích lidí obraz (brand) toho, co znamená klimatická změna. Strategický cíl: tento branding je potřeba "dobře" dokončit.
