@@ -39,6 +39,12 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 
 * Land Use - grafika k přebrání ([Visual Capitalist](https://www.visualcapitalist.com/impact-on-climate-change-and-land-use/), [zdroj](https://www.ipcc.ch/site/assets/uploads/2019/08/4.-SPM_Approved_Microsite_FINAL.pdf) grafiky č.1, strana 6, figure C)
 
+### Lesy, odlesňování
+
+*  inspirace na jednoduchou ale údernou infografiku (přesun [z issue](https://github.com/faktaoklimatu/web/issues/326#issue-532895159)) - přírustek vs. úbytek lesa ve čtverci:
+<img src="https://user-images.githubusercontent.com/5269350/70175207-92cde180-16d6-11ea-8ad8-923753e8c57d.png" width="200">
+* komentář od K.: _"Also klidně bychom mohli udělat edici "úderných infografik", kde budeme prezentovat jen vybrané fakta, které mohou připoutat pozornost a potom pod nich odkazovat na naše detailnější / související infografiky?"_
+
 ### Voda, kryosféra
 
 * Studie: IPCC SR Ocean and Cryosphere ([carbon brief](https://www.carbonbrief.org/in-depth-qa-the-ipccs-special-report-on-the-ocean-and-cryosphere?utm_source=TwitterVid&utm_medium=social&utm_campaign=IPCCoceans0919), [ekolist.cz](https://ekolist.cz/cz/publicistika/nazory-a-komentare/radimn-tolasz-dalsi-zprava-ipcc-oceany-a-kryosfera-v-menicim-se-klimatu), [Greenpeace](https://www.greenpeace.org/czech/tiskova-zprava/4389/nova-zprava-klimatologu-oceany-v-krizi-roztavani-ledovcu-a-zvysovani-morske-hladiny))
