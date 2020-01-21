@@ -20,3 +20,4 @@ Zajímavé zdroje pro tým ("knowledge base"), nápady na nové infografiky, ná
 
 * [Google drive projektu](https://drive.google.com/drive/folders/0AOXaXfRGij6ZUk9PVA)
 * [FAQ z pouličních akademií](https://docs.google.com/spreadsheets/d/1O07Cmru9hoJVaZt9DXQexd-rhjvk5mSTC7CFO67U1Bk/edit#gid=0)
+* Jeňovy slajdy/prezentace [Communicating Climate Change: Rooted in Facts](https://docs.google.com/presentation/d/1Vn7RG_BqeCxU4fVE3mAaehRjuTiUyGlrDSrS2CKFExI/edit?folder=0AIUu8rda0D3UUk9PVA#slide=id.p) 
