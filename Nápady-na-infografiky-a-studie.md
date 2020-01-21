@@ -5,7 +5,9 @@
 
 ### Big picture
 
-* Ten words: [zpráva zde](https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf), strana 3
+* "Ten words":
+    * <img src="https://user-images.githubusercontent.com/5269350/68797702-5c5ff200-0655-11ea-9e5a-36ed52dd06be.png" width="200">
+    * [zpráva zde](https://www.climatechangecommunication.org/wp-content/uploads/2019/10/America_Misled.pdf), strana 3
     * Výhody: 1. dobře čitelné, 2. je to stručné, jasné a výstižné, 3. vědecky podložené, 4. nekontroverzní, 5. aktivizační, 6. obsahuje to naději
 * [Článek z Nature](https://www.nature.com/immersive/d41586-019-02711-4/index.html)
     * Ondráš: Za mě bych si dovolil vyzdvihnout části "NATIONAL COMMITMENTS" a "Climate change's heavy toll"
