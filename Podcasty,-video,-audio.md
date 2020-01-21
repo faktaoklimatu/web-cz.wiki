@@ -5,7 +5,8 @@
 
 ## Video
 
-* How it all ends (risk management grid od Grega): [video1](https://www.youtube.com/watch?v=mF_anaVcCXg&list=PL92EE5DBE2987982F), [video2](https://www.youtube.com/watch?v=zORv8wwiadQ&list=PL-Qwcjz_CK4DSZt842xqggQUNAhgkADrL), [video3](https://www.youtube.com/watch?v=M7r0dH5R4WA), [video4](https://www.youtube.com/watch?v=ZqLzFjUMWwU), [kniha](https://www.amazon.com/Whats-Worst-Happen-Craven-2009-08-20/dp/B01K0VM5PG?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duckduckgo-brave-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B01K0VM5PG)
+* How it all ends (risk management grid od Grega Cravena - svého času měl doménu "Manpollo" - jakože když jsme zvládli misi "člověk na měsíci", tak bysme měli zvládnout i misi "člověk v rozumných podmínkách na Zemi". Udělal velmi obsáhlý seriál HOW IT ALL ENDS, zde je [celý playlist](https://www.youtube.com/watch?v=mF_anaVcCXg&list=PL92EE5DBE2987982F)), zde jen vybraná videa týkající se risk managementu a rozhodování o ne/akci ve věci GCC: <img src="https://user-images.githubusercontent.com/5269350/72831489-4b4de580-3c83-11ea-8c62-35b0b739eb65.png" width="250">
+* [video1](https://www.youtube.com/watch?v=mF_anaVcCXg&list=PL92EE5DBE2987982F), [video2](https://www.youtube.com/watch?v=zORv8wwiadQ&list=PL-Qwcjz_CK4DSZt842xqggQUNAhgkADrL), [video3](https://www.youtube.com/watch?v=M7r0dH5R4WA), [video4](https://www.youtube.com/watch?v=ZqLzFjUMWwU), [kniha](https://www.amazon.com/Whats-Worst-Happen-Craven-2009-08-20/dp/B01K0VM5PG?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duckduckgo-brave-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B01K0VM5PG)
 
 ## Audio
 
