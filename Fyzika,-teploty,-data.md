@@ -49,3 +49,9 @@ How do scientists produce climate model information for specific regions?
 * Klimatická data pro svět: 
   * https://climexp.knmi.nl/selectstation.cgi?id=someone@somewhere
   * https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
+
+### Historické kumulativní emise
+* V historii emisí per capita bylo ČR v letech 1850-1990 v první desítce. V kumulativních emisích per capita je v první desítce stále... tedy náš příspěvek k současnému stavu klimatu je PODSTATNÝ. Tohle bychom měli dostat do infografik... https://www.youtube.com/watch?v=-6eTgWqw5ZY
+* Podkladová data se pokoušel dohledat Olda: Odkaz na zdrojová data posílá sem: https://cdiac.ess-dive.lbl.gov/ Nahoře je ale zmínka o migraci na https://ess-dive.lbl.gov/ Tam se mi po chvíli podařilo dohledat tento dataset, který podle mě posloužil jako podklad pro odkazované video: https://data.ess-dive.lbl.gov/view/ess-dive-ba81a8a8e0bef31-20180727T203854467 Samotná data jsem nezkoumal (nemám zkušenosti s daným formátem) nicméně po bezplatné registraci jsem se k nim mohl bez problémů dostat.
+* http://www.shapingtomorrowsworld.org/lewandowskyhistorespons.html
+* https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
