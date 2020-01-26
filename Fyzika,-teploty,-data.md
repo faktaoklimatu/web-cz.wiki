@@ -39,12 +39,10 @@ How do scientists produce climate model information for specific regions?
 * [CARBON BRIEF> carbon budget and RCP](https://www.carbonbrief.org/analysis-four-years-left-one-point-five-carbon-budget)
 
 # Příroda a Biodiverzita
-### [Science: Pervasive human-driven decline of life on Earth](https://science.sciencemag.org/content/366/6471/eaax3100) - dobrý přehledový článek o ekosystémových službách.  
-
-### Korálové útesy
+* [Science: Pervasive human-driven decline of life on Earth](https://science.sciencemag.org/content/366/6471/eaax3100) - dobrý přehledový článek o ekosystémových službách.  
 * [Nature: Grief grips scientist wittnesing the reef decline](https://www.nature.com/articles/d41586-019-02656-8)
 
-## Klimatická data pro místa v ČR
+# Klimatická data pro místa v ČR
 
 * BRNO: https://data.brno.cz/klima/
 * Budoucí scénaře pro ČR: [článek - Seznam.cz](https://www.seznamzpravy.cz/clanek/cesko-se-ohriva-tady-jsou-duvody-proc-na-vanoce-neni-snih-85184) obsahuje data z ČHMÚ - tedy ČHMÚ má data dó roku 2100 ale nikde je nevystavuje?
