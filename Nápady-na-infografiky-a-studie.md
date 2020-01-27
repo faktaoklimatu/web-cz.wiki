@@ -63,6 +63,14 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
 * Studie: [Dobrodružství fotovoltaiky](https://www.irozhlas.cz/zpravy-domov/fotovoltaika-energetika-obnovitelne-zdroje_1912040600_jab)
 * Infografika: [power generation by source (EU)](https://blisty.cz/art/95914-cr-pali-uhli.html) ([zdroj dat 1](https://sandbag.org.uk/project/power-2018/), [zdroj dat 2](https://sandbag.org.uk/wp-content/uploads/2019/01/Final-excel-Sandbag-Agora-Power-2018.xlsx))
 
+### Rizika FVE
+
+* Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
+
+## Řešení
+
+* Článek z PNAS, 2020: [Social tipping dynamics for stabilizing Earth’s climate by 2050](https://www.pnas.org/content/early/2020/01/14/1900577117)
+
 ### Divestment
 
 * Co vsechno to muze obnaset shrnuje obsahly clanek [NewYorker: money is the oxygen...]( https://www.newyorker.com/news/daily-comment/money-is-the-oxygen-on-which-the-fire-of-global-warming-burns)
@@ -71,10 +79,6 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
    - pojistovny se zavazou nepojistovat fosilni projekty
    - obcane se mohou zapojovat do kampani, protestu a bojkotu usilujicich o dosazeni vyse uvedenych bodu (napr. protesty ci bojkoty pobocek vyse uvedenych bank)
 * Report [Banking on Climate](https://www.ran.org/wp-content/uploads/2019/03/Banking_on_Climate_Change_2019_vFINAL1.pdf)
-
-### Rizika FVE
-
-* Lidé nevěří, když jsou věci prezentovány jednostranně. Důvěryhodnost sle relativně snadno zvýšit explicitním pojmenováním rizik navrhovaných řešení.
 
 ## Budoucnost
 
