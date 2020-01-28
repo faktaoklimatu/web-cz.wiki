@@ -101,3 +101,7 @@ https://www.abc.net.au/news/2019-12-06/how-climate-change-has-impacted-your-life
 ### Mapy z Arcdata 
 Chtěli bychom embednout interaktivní mapy, ktere vytvořila společnost ARCdata a Radim Tolasz použil ve sve prezentaci. StoryMaps od Radima Tolasze https://storymaps.arcgis.com/stories/623ff16d5dd54607a1a272539aa5dda2
 kontakt na společnost ARCdata inka.tesarova@arcdata.cz
+
+## Risk management GCC
+Vše je zde ve [vedlejší Wiki sekci](https://github.com/faktaoklimatu/web/wiki/Podcasty,-video,-audio#how-it-all-ends---risk-management-gcc) - je to o tom, proč se furt zaobíráme _řádky_ v mřížce, když máme přemýšlet _sloupcově_ - což i normálně děláme, akorát v případě GCC to mnoho lidí dělá nelogicky jinak:
+<img src="https://user-images.githubusercontent.com/5269350/73247421-183eb100-41b1-11ea-8975-a6d1dc64aafc.png" width="250">
