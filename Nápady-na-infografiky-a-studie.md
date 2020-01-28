@@ -35,6 +35,9 @@ https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
     * v některých oblastech jsme naráželi na obtížnost s metodologií (například kam zahrnout geograficky letectví, jak zohlednit export české elektřiny) - tato grafika by pomohla ukázat, proč to není příliš velký problém (v ČR se exporty a importy CO2 v zásadě vyrovnávají)
 * Doplnit vývoj emisí různých zemí v čase (EDGAR obsahuje emise 1970-2012). Doufám, že v infografice by mohlo vyjít například: 1. pokles emisí EU a zároveň ekonomický růst, 2. u Číny (a dalších regionů) se projeví prudký nárůst emisí v prvních fázích ekonomického růstu, později emise rostou pomaleji než ekonomika
 * [Just 100 companies responsible for 71% of global emissions](https://www.theguardian.com/sustainable-business/2017/jul/10/100-fossil-fuel-companies-investors-responsible-71-global-emissions-cdp-study-climate-change) 
+* [Emise pro ruzne potraviny - Carbon footprint of your food](https://ourworldindata.org/uploads/2020/01/Environmental-impact-of-foods-by-life-cycle-stage.png)
+  * Vcetne faktoru, ktere zpusobuji emise - napriklad lze videt, jaky podil emisi je spojeny s dopravou jidla (zanedbatelny) a jaky s obaly
+  * Zde v puvodni strance - https://ourworldindata.org/food-choice-vs-eating-local
 
 ### Land use
 
