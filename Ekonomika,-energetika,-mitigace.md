@@ -1,4 +1,7 @@
 (vše mimo fyzikální věci)
+
+## Sociologie
+* [PNAS: Social tipping dynamics  for stabilizing Earth’s climate by 2050](https://www.pnas.org/content/early/2020/01/14/1900577117)
  
 ## Scénáře odklonu od uhlí
 * [Německé scénáře](https://oenergetice.cz/elektrarny-evropa/nemecko-se-dohodlo-odklonu-od-uhli-predstavilo-kompletni-harmonogram-odstavovani-hnedouhelnych-elektraren včetně harmonogramu odstavování.)
