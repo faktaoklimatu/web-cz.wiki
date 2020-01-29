@@ -33,6 +33,8 @@ Jsou tam nějaké zajímavé odkazy a citáty. Například, na straně 30, "The 
 * [Video](https://www.youtube.com/watch?v=XHX9pmQ6m_s&fbclid=IwAR2NM1KcOYKYizow32ZJ26cA8kvrgqixUqBcevJ97TWmRsOGv8-ITsHJVBw) Ve videu tvrdi, ze mohou provozovat CCS s cenou 94-232 $ / t CO2 (a odkazuji na stavajici technologie s cenou cca 600 $ / t CO2. Podle IPCC jsem nekde videl i nizsi odhad, nicmene tyto vypadaji duveryhodneji. Odhadoval bych, ze s dalsim rozsirenim technologii ceny jeste poklesnou. Zaroven toto take povazuji za maximalni odhady pro nezbytnou uhlikovou dan, pokud by byla v takove vysi, vedla by k masivnimu rozsireni CCS. Aktualne fungujici CCS projekty odchytavaji radove desitky milionu tun CO2 rocne.
 * Island pry umi CCS do formy mineralu s cenou 30 $ / t CO2 (koncetrovany CO2 z geotermalni elektrarny), oproti pry beznym cenam CCS z atmosfery 600-1000 $ / t CO2 
   * https://informationisbeautiful.net/beautifulnews/1167-iceland-carbon-rocks/ 
+  * https://qz.com/1100221/the-worlds-first-negative-emissions-plant-has-opened-in-iceland-turning-carbon-dioxide-into-stone/
+  * https://www.bbc.co.uk/news/world-43789527
 * Dve relativne zavedene firmy v oboru, Svante a Climeworks, zacinaji spolupracovat aby dokazali snizit cenu CCS z ambient air na 100 $ / t CO2
   * https://www.bloomberg.com/news/articles/2020-01-27/bid-to-cut-carbon-capture-cost-80-gets-nudge-in-joint-venture
 
