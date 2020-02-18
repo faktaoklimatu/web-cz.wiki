@@ -44,8 +44,7 @@ Jsou tam nějaké zajímavé odkazy a citáty. Například, na straně 30, "The 
 * https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
 
 ## Rešerše
-* [Rečka, L., & Ščasný, M. (2016). 80% snížení emisí skleníkových plynů: Analýza vývoje energetiky České republiky do roku 2050](../sources/recka_2016.md)
+* [[Rečka, L., & Ščasný, M. (2016). 80% snížení emisí skleníkových plynů: Analýza vývoje energetiky České republiky do roku 2050|reserse-recka-2016]]
 
-[[images/recka_2016_graf_3.jpg|nejaky obrazek]]
 
 
