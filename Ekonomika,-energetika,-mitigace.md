@@ -13,6 +13,7 @@
 * [Deloite: rozvoj obnovitelnych zdroju v CR](https://www2.deloitte.com/cz/cs/pages/energy-and-resources/articles/rozvoj-obnovitelnych-zdroju-do-roku-2030.html)
 * [Energetika.tzb: Navrh ceskeho energetickeho planu...](https://energetika.tzb-info.cz/energeticka-politika/19784-navrh-ceskeho-planu-pro-zmeny-klimatu-prehlizi-nejlevnejsi-technologie-oze-zustava-repka-a-paleni-biomasy)
 
+
 ## Ekonomika
 
 * [Exponential Roadmap](https://exponentialroadmap.org/) - organiazce, která vydala několik reportů. Reporty jsou barevné s mnoha fotkama a málo tvrdýma datama. Některé tvrzení jsou zajímavé, docela dobře postihují to, že cesta k nízkouhlíkové budoucnosti se bude týkat všech sektorů. Některé sektory se těžko dekarbonizují, jiné snáze...  Poznámky Honzy Myzlivečka: je to "povídání" čím toho lze dosáhnout, nikoliv faktická argumentace že tohle je nejlevnější způsob, nebo že tohle jsou způsoby/technologie s pozitivní Cost- benefit analýzou.
@@ -41,3 +42,10 @@ Jsou tam nějaké zajímavé odkazy a citáty. Například, na straně 30, "The 
 
 ## Emise se započítáním importu a exportu
 * https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
+
+## Rešerše
+* [Rečka, L., & Ščasný, M. (2016). 80% snížení emisí skleníkových plynů: Analýza vývoje energetiky České republiky do roku 2050](../sources/recka_2016.md)
+
+[[images/recka_2016_graf_3.jpg|nejaky obrazek]]
+
+
