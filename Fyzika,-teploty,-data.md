@@ -1,3 +1,4 @@
+
 # Historie teploty
 
 ## Rekonstrukce globální teploty
@@ -67,6 +68,11 @@ How do scientists produce climate model information for specific regions?
 * [CARBON BRIEF: How well have climate models projected global warming](https://www.carbonbrief.org/analysis-how-well-have-climate-models-projected-global-warming)
 * [Geophys. research letters: Evaluating the performance of past climate model projections](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2019GL085378) Analýza výsledků modelů z let 1970 - 2007, srovnání skutečného vývoje GMST a modelované předpovědi, srovnání předpokládaného a reálného vývoje koncentrací CO2 a dalších driverů v modelech. 
 * [Dokumentace k modelu klimatu](http://www.umr-cnrm.fr/gmgec/arpege-climat/ARPCLI-V5.2/doca/doca.html) - odkazuje na ni Ladislav Metelka v jednom ze svých [článků](http://blog.aktualne.cz/blogy/ladislav-metelka.php?itemid=35463)
+
+### klimatick0 modely - jednoducha fyzika 
+
+* Korelace teplotnního nárůstu od 1880 a efektů vulkanické činnosti, slunce, odlesňování a skleníkových plynů... https://www.bloomberg.com/graphics/2015-whats-warming-the-world/
+
 
 ## Representative Concentration Pathways
 
