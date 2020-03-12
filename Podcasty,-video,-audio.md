@@ -1,3 +1,8 @@
+## Blogy
+
+* John Cook> Cranky Uncle: https://crankyuncle.com/highlights-from-my-reddit-ama/  - úvahy nad různými aspekty a tématy. Spousta inspirace pro kvalitní argumentaci. 
+
+
 ## Podcasty
 * [John Cook (sceptical scientist) on Climate change communication](https://www.btrtoday.com/listen/btrweekly/ep-137-john-cook-on-climate-change-communication-w-joe-virgillito-ford-v-ferrari/) - Rozebírá mimo jiné argumentační vzorce (RedHerring, False dichotomies...)
 * [Jan Krajhanzl: Nemůžeme být dokonalí v nedokonalém světě](https://video.aktualne.cz/dvtv/boj-o-klima-vymyvame-kelimky-od-jogurtu-a-pak-letime-pres-pu/r~d0bc0256de1911e98776ac1f6b220ee8/) míní environmentální psycholog. Lidem je potřeba říkat o klimatu pravdu, bez hysterie. Strach je na obou stranách. Ti, kteří změny popírají, se bojí o vlastní představu budoucnosti (DVTV rozhovor s Drtinovou)
