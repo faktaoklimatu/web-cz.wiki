@@ -1,10 +1,10 @@
 ## Kniha
-[Sustainable Energy - Without the Hot Air](https://www.withouthotair.com/)
+[**Sustainable Energy - Without the Hot Air**](https://www.withouthotair.com/)
 - lze stahnout jako [PDF](https://www.withouthotair.com/download.html)
 - vypada velice zajimave a navic ji doporucuje Marek :)
 
 ## Videa
-[Final interview and tribute](https://www.youtube.com/watch?v=sCyidsxIDtQ)
+[**Final interview and tribute**](https://www.youtube.com/watch?v=sCyidsxIDtQ)
 - lidsky, intimni rozhovor se smutnym zaverem
 - zamerene dost na reality-check renewables, jako zjevne vetsina jeho dila
 - v UK obnovitelne zdroje nemaji prilis smysl, zpravidla nabizi 2 kWh na osobu denne tady a 2 kWh tamhle, zatimco my potrebujeme 125 kWh na osobu denne (v USA dokonce 250 kWh) - neco lze vyresit vyssi efektivitou vyuzivani energie ci nizsi spotrebou, nejspis vsak ne faktor 10
@@ -16,7 +16,7 @@
 - ve videu zminuje [An Ecomodernist Manifesto](http://www.ecomodernism.org/) - neznam, chci vice prozkoumat
 - na konci tez doporucuje http://tool.globalcalculator.org
 
-[A reality check on renewables](https://www.youtube.com/watch?v=E0W1ZZYIV8o)
+[**A reality check on renewables**](https://www.youtube.com/watch?v=E0W1ZZYIV8o)
 
-[Sustainable Energy - Without the Hot Air](https://www.youtube.com/watch?v=GFosQtEqzSE)
+[**Sustainable Energy - Without the Hot Air**](https://www.youtube.com/watch?v=GFosQtEqzSE)
 - velice hutne shrnuti knihy
