@@ -51,13 +51,13 @@
   * https://www.bbc.co.uk/news/world-43789527
 * Dve relativne zavedene firmy v oboru, Svante a Climeworks, zacinaji spolupracovat aby dokazali snizit cenu CCS z ambient air na 100 $ / t CO2
   * https://www.bloomberg.com/news/articles/2020-01-27/bid-to-cut-carbon-capture-cost-80-gets-nudge-in-joint-venture
-* [[David MacKay|mackay-david]] tez doporucuje CCS, idealne v kombinaci se spalovnami biomasy
+* [[David MacKay|David-MacKay]] tez doporucuje CCS, idealne v kombinaci se spalovnami biomasy
 
 ## Emise se započítáním importu a exportu
 * https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions
 
 ## Rešerše
 * [[Rečka, L., & Ščasný, M. (2016). 80% snížení emisí skleníkových plynů: Analýza vývoje energetiky České republiky do roku 2050|reserse-recka-2016]]
-* [[David MacKay|mackay-david]]
+* [[David MacKay|David-MacKay]]
 
 
