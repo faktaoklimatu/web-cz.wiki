@@ -45,6 +45,6 @@ Jsou tam nějaké zajímavé odkazy a citáty. Například, na straně 30, "The 
 
 ## Rešerše
 * [[Rečka, L., & Ščasný, M. (2016). 80% snížení emisí skleníkových plynů: Analýza vývoje energetiky České republiky do roku 2050|reserse-recka-2016]]
-* [[MacKay, D.|mackay-david]]
+* [[David MacKay|mackay-david]]
 
 
