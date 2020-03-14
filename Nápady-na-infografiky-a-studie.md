@@ -21,6 +21,7 @@
 * [Warming stripes](https://www.warningstripes.com/)
 * Grafika reprezentující růst teplot - data ze stanic:  https://climexp.knmi.nl/selectstation.cgi?id=someone@somewhere
 https://data.giss.nasa.gov/gistemp/station_data_v4_globe/
+* [Global temperature change](http://www.climate-lab-book.ac.uk/files/2018/12/spiral_2018_WMO_large.gif) by Ed Hawkins
 
 ### CO2, emise
 
