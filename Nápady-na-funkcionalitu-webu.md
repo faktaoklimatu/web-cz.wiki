@@ -7,3 +7,5 @@
     * Automatický štítek na dlouho neakticní issues?
     * Šablona pull requestu?
     * Welcome message pre člověka do prvního issue? (Markdown basics?)
+* označení nových infografik/sekcí aka "nové" v rožku náhledů, nějak takto: <img src="https://user-images.githubusercontent.com/5269350/76256489-53bca880-6250-11ea-9c82-5255dfb078da.png" width="400"/> zde je původní issue: https://github.com/faktaoklimatu/web/issues/449
+* ...
