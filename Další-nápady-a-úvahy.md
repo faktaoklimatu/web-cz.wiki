@@ -11,3 +11,4 @@
 
 * Politické strany (program, návrhy v parlamentě, ...)
 * Média (televize, rozhlas, časopisy, noviny, speciály, konkrétní redaktoři)
+* Systematický přehled toho, kdo nás použil
