@@ -3,6 +3,11 @@
 * https://www.kurovcovamapa.cz/
 * Kniha: A Bright Future: How Some Countries Have Solved Climate Change and the Rest Can Follow http://www.brightfuturebook.com/
 
+### Credibility spectrum
+Spektrum kredibility nějak podobně jako to má G. Craven ve své knize:
+
+<img src="https://user-images.githubusercontent.com/5269350/88179854-c42afb80-cc2c-11ea-9e5d-51f882a249bb.jpg" width="200"> - diskuse k tomu viz [zavřené issue #600](https://github.com/faktaoklimatu/web/issues/600).
+
 ### Big picture
 
 * "Ten words":
